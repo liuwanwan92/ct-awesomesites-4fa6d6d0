@@ -20,14 +20,17 @@
 
 </div>
 
-每个收集的网站都经过测试和修复，都可以在本地主机上运行。克隆存储库后，进入网站的文件夹，只需启动本地 HTTP 服务器（例如`live-server`）即可离线运行网站。
+每个收集的网站都经过测试和修复，都可以在本地主机上运行。但请注意：**本仓库只存放截图和索引清单，网站源码不在这里，而在 `AwesomeSites-Pack01`～`Pack06` 等仓库里**。所以下面的示例是克隆对应的 **Pack 仓**、进入其中的站点文件夹来运行，**不是**在本仓库里建目录或操作。克隆对应的 Pack 仓后，进入站点文件夹，启动本地 HTTP 服务器（例如 `live-server`）即可离线运行。
 
 示例
 ```bash
-clone git@github.com:ezshine/AwesomeSites-Pack01.git
+git clone git@github.com:ezshine/AwesomeSites-Pack01.git
 cd ./AwesomeSites-Pack01/game/choochooworld.com/
 live-server
 ```
+
+> 想往这个仓库**新增 / 替换**一个备份站点？请先看 [维护说明 `MAINTAINING_cn.md`](./MAINTAINING_cn.md)：里面写清楚了截图放哪、分类怎么选、哪些内容会被自动生成流程覆盖、以及怎么在本地确认显示正常。
+
 <div align="center">
 
 ## 免责声明
